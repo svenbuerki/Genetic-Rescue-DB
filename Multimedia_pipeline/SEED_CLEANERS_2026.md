@@ -2,13 +2,13 @@
 
 *Generated 2026-11-30 from `LEPA_SQL.db` by `seed_cleaners_report.py`. A **germplasm** is all the seeds of one mother plant (occurrence); each has exactly one cleaner, recorded from the initials on the event envelope (`Germplasm.personID`).*
 
-**1063 germplasm** cleaned and loaded for 2026; **948** have a known cleaner, **115** are not yet assigned (no initials on the envelope, or several initials written once for the whole envelope).
+**1063 germplasm** cleaned and loaded for 2026; **950** have a known cleaner, **113** are not yet assigned (no initials on the envelope, or several initials written once for the whole envelope).
 
 | Rank | Cleaner | Germplasm | Share of assigned | Seed (g) | Est. seeds | Locations | Envelopes (events) | Dates written on envelopes |
 |---:|---|---:|---:|---:|---:|---:|---:|---|
-| 1 | Ian Robertson | 229 | 24% | 45.01 | 105,656 | 14 | 84 | 2026-11-24 → 2026-11-24 |
+| 1 | Ian Robertson | 230 | 24% | 45.61 | 107,045 | 14 | 84 | 2026-11-24 → 2026-11-24 |
 | 2 | Peggy Martinez | 181 | 19% | 44.24 | 103,884 | 9 | 60 | 2026-10-16 → 2026-11-23 |
-| 3 | Isaac Carretero | 102 | 11% | 23.22 | 54,515 | 11 | 26 | 2026-10-08 → 2026-11-23 |
+| 3 | Isaac Carretero | 103 | 11% | 24.77 | 58,148 | 11 | 26 | 2026-10-08 → 2026-11-23 |
 | 4 | Sam Billingsley | 98 | 10% | 16.22 | 38,061 | 14 | 39 | 2026-08-12 → 2026-10-29 |
 | 5 | Lizzie Berrier | 81 | 9% | 24.48 | 57,486 | 5 | 22 | 2026-10-02 → 2026-11-20 |
 | 6 | Alex Scott | 76 | 8% | 24.37 | 57,240 | 8 | 36 | 2026-10-02 → 2026-11-13 |
@@ -18,7 +18,7 @@
 | 10 | Kylie Stear | 17 | 2% | 3.31 | 7,762 | 3 | 7 | 2026-09-25 → 2026-11-20 |
 | 11 | Megan Marty | 7 | 1% | 2.00 | 4,708 | 3 | 5 | 2026-10-20 → 2026-11-23 |
 | 12 | CR [unidentified - seed cleaning 2026] | 1 | 0% | 0.56 | 1,306 | 1 | 1 | 2026-10-19 → 2026-10-19 |
-| — | *— not yet assigned —* | 115 | — | 28.95 | 67,970 | 10 | 39 | — |
+| — | *— not yet assigned —* | 113 | — | 26.81 | 62,948 | 10 | 38 | — |
 
 ## By location
 
@@ -34,7 +34,7 @@
 | loc 11 (EO27-1) | 125 | 75 |  | 17 | 9 |  |  | 17 |  |  |  |  |  | 7 |
 | loc 13 (EO30-1) | 16 |  |  | 12 |  |  |  |  |  |  |  |  |  | 4 |
 | loc 16 (EO18-7) | 76 |  | 7 | 2 | 8 | 12 | 16 | 3 | 20 |  | 5 | 1 | 1 | 1 |
-| loc 17 (EO18-7) | 103 | 2 |  | 26 | 28 |  |  | 4 |  |  |  |  |  | 43 |
+| loc 17 (EO18-7) | 103 | 3 |  | 27 | 28 |  |  | 4 |  |  |  |  |  | 41 |
 | loc 18 (EO18-8) | 59 |  |  | 4 | 6 | 17 |  | 4 |  |  |  |  |  | 28 |
 | loc 19 (EO18-7) | 1 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |
 | loc 20 (EO25-A) | 87 | 3 | 7 | 16 | 3 | 15 | 9 |  | 8 | 14 | 7 | 5 |  |  |

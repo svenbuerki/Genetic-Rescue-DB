@@ -1103,3 +1103,4 @@
 
 ## 20261130 — issue #31 replies (Ian, Isaac)
 - Ian +7 (1042, 1128, 1129, 1131, 1156, 1401, 1405); Isaac +62 (all of #6; #11 non-red rows; blue-ink weights on #12, #13, #19, #21, #22, #23, #34, #35, #42; 1464, 1404, 1172–1174, 1325). Rows kept in staging_2026/cleaner_confirmations_issue31.csv. #47 not Ian, #40 not Isaac → back to no match. 1406 claimed by both → open. Teo inference (no leading zero: 1316–1319, 1324, 1333, 1334, 1348) not applied — asked Teo on #31. Issue #31 updated (comment + body banner + title). Backup `LEPA_SQL.db.bak-ian-isaac-31-20261130`. 948/1063 assigned, 115 open.
+- 1406 resolved (Ian's pen-colour read, photo confirms): 1406 red → Ian, 1407 blue → Isaac. #31 comment + title updated. 950/1063 assigned, 113 open. Backup `LEPA_SQL.db.bak-1406-20261130`.
