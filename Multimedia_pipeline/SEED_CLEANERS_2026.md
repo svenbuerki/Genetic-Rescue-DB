@@ -2,15 +2,15 @@
 
 *Generated 2026-11-30 from `LEPA_SQL.db` by `seed_cleaners_report.py`. A **germplasm** is all the seeds of one mother plant (occurrence); each has exactly one cleaner, recorded from the initials on the event envelope (`Germplasm.personID`).*
 
-**1063 germplasm** cleaned and loaded for 2026; **950** have a known cleaner, **113** are not yet assigned (no initials on the envelope, or several initials written once for the whole envelope).
+**1063 germplasm** cleaned and loaded for 2026; **953** have a known cleaner, **110** are not yet assigned (no initials on the envelope, or several initials written once for the whole envelope).
 
 | Rank | Cleaner | Germplasm | Share of assigned | Seed (g) | Est. seeds | Locations | Envelopes (events) | Dates written on envelopes |
 |---:|---|---:|---:|---:|---:|---:|---:|---|
 | 1 | Ian Robertson | 230 | 24% | 45.61 | 107,045 | 14 | 84 | 2026-11-24 → 2026-11-24 |
-| 2 | Peggy Martinez | 181 | 19% | 44.24 | 103,884 | 9 | 60 | 2026-10-16 → 2026-11-23 |
+| 2 | Peggy Martinez | 184 | 19% | 44.91 | 105,453 | 9 | 61 | 2026-10-16 → 2026-11-23 |
 | 3 | Isaac Carretero | 103 | 11% | 24.77 | 58,148 | 11 | 26 | 2026-10-08 → 2026-11-23 |
 | 4 | Sam Billingsley | 98 | 10% | 16.22 | 38,061 | 14 | 39 | 2026-08-12 → 2026-10-29 |
-| 5 | Lizzie Berrier | 81 | 9% | 24.48 | 57,486 | 5 | 22 | 2026-10-02 → 2026-11-20 |
+| 5 | Lizzie Berrier | 81 | 8% | 24.48 | 57,486 | 5 | 22 | 2026-10-02 → 2026-11-20 |
 | 6 | Alex Scott | 76 | 8% | 24.37 | 57,240 | 8 | 36 | 2026-10-02 → 2026-11-13 |
 | 7 | Jayden Yun | 73 | 8% | 17.23 | 40,465 | 9 | 29 | 2026-10-12 → 2026-11-10 |
 | 8 | Ashley Zahurak | 64 | 7% | 18.92 | 44,427 | 5 | 19 | 2026-10-02 → 2026-11-06 |
@@ -18,7 +18,7 @@
 | 10 | Kylie Stear | 17 | 2% | 3.31 | 7,762 | 3 | 7 | 2026-09-25 → 2026-11-20 |
 | 11 | Megan Marty | 7 | 1% | 2.00 | 4,708 | 3 | 5 | 2026-10-20 → 2026-11-23 |
 | 12 | CR [unidentified - seed cleaning 2026] | 1 | 0% | 0.56 | 1,306 | 1 | 1 | 2026-10-19 → 2026-10-19 |
-| — | *— not yet assigned —* | 113 | — | 26.81 | 62,948 | 10 | 38 | — |
+| — | *— not yet assigned —* | 110 | — | 26.14 | 61,379 | 10 | 37 | — |
 
 ## By location
 
@@ -42,7 +42,7 @@
 | loc 24 (EO24) | 5 | 5 |  |  |  |  |  |  |  |  |  |  |  |  |
 | loc 26 (EO70) | 42 | 19 |  | 15 | 8 |  |  |  |  |  |  |  |  |  |
 | loc 27 (EO8) | 15 |  | 15 |  |  |  |  |  |  |  |  |  |  |  |
-| loc 28 (EO8) | 122 | 83 | 4 | 3 |  |  | 7 | 14 |  |  |  |  |  | 11 |
+| loc 28 (EO8) | 122 | 83 | 7 | 3 |  |  | 7 | 14 |  |  |  |  |  | 8 |
 | loc 37 (EO27-1) | 38 |  | 22 | 3 | 1 |  |  | 5 | 7 |  |  |  |  |  |
 | loc 39 (EO67) | 6 |  |  | 1 |  |  |  |  |  |  |  |  |  | 5 |
 | loc 42 (EO30-2) | 34 | 21 |  |  | 8 |  |  |  |  |  |  |  |  | 5 |

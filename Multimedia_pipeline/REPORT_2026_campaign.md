@@ -156,10 +156,10 @@ Seed processing runs after the season: each plant's seeds are cleaned and weighe
   - **loc 20:** events 351, 362 and 363 not yet imaged (11 plants: 2665–2667, 2710–2717).
   - **loc 28:** July-14 events 592–610 (40 plants) not yet imaged, plus occ 3412, which has a weight but no germplasmID (#21).
 - **18 locations not yet imaged** (466 plants). Whether their seeds have been cleaned is not yet recorded.
-- **Who cleaned:** each germplasm (one mother plant) has exactly one cleaner, recorded in `Germplasm.personID`. **950 of 1,063** have one so far: Ian Robertson 230, Peggy Martinez 181, Isaac Carretero 103, Sam Billingsley 98, Lizzie Berrier 81, Alex Scott 76, Jayden Yun 73, Ashley Zahurak 64, Teo Geisler 19, Kylie Stear 17, Megan Marty 7; initials CR (1) still to be identified. Full ranking with grams, estimated seeds and a per-location breakdown: **[seed-cleaner leaderboard](SEED_CLEANERS_2026.md)**.
+- **Who cleaned:** each germplasm (one mother plant) has exactly one cleaner, recorded in `Germplasm.personID`. **953 of 1,063** have one so far: Ian Robertson 230, Peggy Martinez 184, Isaac Carretero 103, Sam Billingsley 98, Lizzie Berrier 81, Alex Scott 76, Jayden Yun 73, Ashley Zahurak 64, Teo Geisler 19, Kylie Stear 17, Megan Marty 7; initials CR (1) still to be identified. Full ranking with grams, estimated seeds and a per-location breakdown: **[seed-cleaner leaderboard](SEED_CLEANERS_2026.md)**.
   - **Where these come from:** mostly the initials written on the envelopes. A single set of initials covers every row only when all entries are in the same pen colour.
   - **Handwriting samples:** Ian's envelopes were identified against a confirmed sample of his handwriting, and location 27 was credited to Peggy the same way. On 2026-10-20, samples from the newly initialled sheets attributed 7 more envelopes to Lizzie (4) and Jayden (3). All were confirmed by Sven.
-  - **The remaining 113** are listed by proposed cleaner, with images, in #31 for the team to confirm (Ian's confirmed list of 2026-11-26 resolved 38; see also #24), together with how the handwriting-sample method can resolve them.
+  - **The remaining 110** are listed by proposed cleaner, with images, in #31 for the team to confirm (Ian's confirmed list of 2026-11-26 resolved 38; see also #24), together with how the handwriting-sample method can resolve them.
 
 ### Where to clean next — priorities from the SRK Phase 5 design
 
@@ -610,4 +610,4 @@ per-row initials), the 59 envelopes still holding unassigned germplasm were comp
 **Team replies on #31 (2026-11-30).** Ian and Isaac reviewed the proposals: **+7 Ian, +62 Isaac** (Isaac's
 are the blue-ink weights in the envelopes that could not be separated by handwriting). #47 is not Ian's and
 #40 is not Isaac's. 1406 was claimed by both; Ian then read the envelope by pen colour and the photo agrees (1406 red → Ian, 1407 blue → Isaac). Their suggestion that weights without a leading
-zero are Teo's (1316–1319, 1324, 1333, 1334, 1348) waits for Teo. 113 germplasm remain open.
+zero are Teo's (1316–1319, 1324, 1333, 1334, 1348) waits for Teo. Peggy then claimed 1158–1160 (proposed for Jayden), and Kylie said 1563 is not hers. 110 germplasm remain open.
