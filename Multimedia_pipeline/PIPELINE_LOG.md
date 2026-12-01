@@ -1109,3 +1109,30 @@
 ## 20261201 — issue #31 replies (Teo, Alex, Sam)
 - Teo +30: open rows of events 267, 268, 299, 300, 302, 431, 432, 536, 537 + 1155, 1157, 1545, 1462, 1463, 1465, 1466. Teo wrote "whole event" for 431/432/536, but their blue-ink rows were already confirmed by Isaac → left with Isaac, Teo asked on #31. Alex +5 (1467–1471). Sam: 1545, 1155, 1157 (→ Teo) and 1351 not his → 1351 to No match; Sam asked to confirm the rest of his proposals (14 germplasm). Backup `LEPA_SQL.db.bak-teo-alex-20261201`. 988/1063 assigned, 75 open. #31 comment + body/title rebuilt with new `work/issue31_rebuild.py` (proposals now kept in `staging_2026/issue31_proposals.json`).
 - Sam +14 (1132–1136, 1541–1544, 1546, 1349, 1350, 1352, 1353): his reply listed only what is not his; Sven: the rest are his. Backup `LEPA_SQL.db.bak-sam-20261201`. 1002/1063 assigned, 61 open. #31 body/title rebuilt (v4) + comment.
+- #30 updated 2026-12-01: events 351, 362, 363 confirmed loc 20 (barcodes, dates, GPS, plant photos) but not in the loc 20 bundle (Sven) — likely misfiled; Peggy asked to check loc 21/19 bundles and the cleaning queue.
+- Sven searched: envelopes of events 351, 362, 363 not found. Remark 'SEED ENVELOPE NOT FOUND (searched 2026-12-01; issue #30)' added to occ 2665–2667, 2710–2717 (11). #30 comment. Backup `LEPA_SQL.db.bak-envmissing-20261201`.
+
+## 20261201-201525 — germplasm_seeds --load germplasm_results_20261201a.json
+- staged 69 rows (OK 22, FLAG 47, NO_SEED 0, LOADED 0, SKIP 0); acquisitionDate sources {'sheet': 69}; 1 events incomplete. Review staging_2026/germplasm_staging.csv.
+
+## 20261201-201532 — germplasm_seeds --load germplasm_results_20261201a.json
+- staged 69 rows (OK 58, FLAG 11, NO_SEED 0, LOADED 0, SKIP 0); acquisitionDate sources {'sheet': 69}; 1 events incomplete. Review staging_2026/germplasm_staging.csv.
+
+## 20261201-202043 — germplasm_seeds --load germplasm_results_20261201a.json
+- staged 69 rows (OK 66, FLAG 3, NO_SEED 0, LOADED 0, SKIP 0); acquisitionDate sources {'sheet': 69}; 1 events incomplete. Review staging_2026/germplasm_staging.csv.
+
+## 20261201-202418 — germplasm_seeds --load germplasm_results_20261201a.json
+- staged 69 rows (OK 69, FLAG 0, NO_SEED 0, LOADED 0, SKIP 0); acquisitionDate sources {'sheet': 69}; 0 events incomplete. Review staging_2026/germplasm_staging.csv.
+
+## 20261201-202433 — germplasm_seeds --commit --apply
+- inserted 69 Germplasm rows (seed sheets → occurrenceID FK); 0 held as FLAG; 3 seed-quality notes appended to Events.eventRemarks; 0 loaded rows backfilled (personID/acquisitionDate); new placeholder Persons none; acquisitionDate = photo-date proxy for 0 rows (issue #20). Backup `LEPA_SQL.db.bak-germplasm-20261201-202433`.
+
+## 20261201-202433 — germplasm_seeds --sheets-mm --apply
+- linked 27 seed-sheet / location-form images to Multimedia (Event tableID 11 / Location tableID 9), copied as LEPA_<date>_<sha8>.jpg. Backup `LEPA_SQL.db.bak-germplasmmm-20261201-202433`.
+
+## 20261201 — locations 50, 8, 28 (part 2) and event 351 (Stage C)
+- PXL_20261201_194757075–195629705 (28 photos; transcribed by 2 read-only agents, checked against the DB): loc 50 + loc 8 location forms, loc 28 "Part 2" folder cover (not registered), 25 seed sheets → **+69 Germplasm** (15.8 g). Loc 50 complete (17), loc 8 complete (9), loc 28 162/163 (only 3412, #21), loc 20 event 351 (2665–2667 → 2039–2041, MM; envelope misfiled in loc 28 bundle; SEED ENVELOPE NOT FOUND remark replaced). Issue #28 answered (1935–1939, 2006–2008 = loc 50).
+- **Event 604 correction (Sven):** sheet + July field form page 2 list plants 3552–3554; boards read OC 3532–3534 EV 0604 L#28 (photos 11:21–11:25, 2026-07-14), and 3552–3554 are loc 27 plants (events 614/615) with germplasm 1532/1533/1529. Germplasm 2078–2080 loaded on 3532–3534 via `correctedOccurrenceID` in germplasm_overrides.csv; remark on each plant. Evidence sheet built from the sheet, both form pages and 10 board photos.
+- Weights confirmed by Sven: 3759 0.1556, 3760 0.2691, 3538 0.1365, 3542 0.0534, 3509 0.0060, 3510 0.0216, 3839 0.0650, 3842 0.1003. Seed notes → events 601, 605, 715. Location-form check waived (--allow-missing-location-form) for locs 28/20 (forms photographed with earlier batches). Multimedia check OK (27 registered). 1132/1581; 1071 with cleaner, 61 open.
+- #28 answered (comment); #30: event 351 found (comment + title → events 362, 363).
+- #28 closed. #30: refiling note for event 351 (from loc 28 part 2 folder, between events 595 and 596, back to loc 20).

@@ -19,7 +19,7 @@
 | **Events** (slick spots) | **486** | each with GPS + habitat/condition + associated taxa (incl. a few data-only, seedless slick spots at EO61 and EO30-3) |
 | **Locations** | revisits + 13 new: EO69 (41), EO30-2 (42), EO27-5 (43), EO27 (44), EO27-1 (45, 46), EO8 (47), EO26 (48, 49), EO27 (50), EO30-3 (51), EO30-4 (52), new 2026 population (53) | thirteen genuinely new sites this season; the rest are revisits (link, no insert). |
 | **Plant images** phenotyped | **1,571 / 1,581 (99%)** | each has a linked board image; measured height/crown/size class |
-| **Seed accessions** (`Germplasm`) | **1,063 / 1,581 (67%)** | seeds cleaned, weighed and given a germplasmID; 255.6 g ≈ 600,000 seeds. 25 of 43 locations imaged so far (23 complete). Tally and priorities: below; who cleaned what: [leaderboard](SEED_CLEANERS_2026.md). |
+| **Seed accessions** (`Germplasm`) | **1,132 / 1,581 (72%)** | seeds cleaned, weighed and given a germplasmID; 266.4 g ≈ 626,000 seeds. 27 of 43 locations imaged so far (25 complete). Tally and priorities: below; who cleaned what: [leaderboard](SEED_CLEANERS_2026.md). |
 
 The **1,581 occurrences span 19 EOs**; the full per-EO yield, together with every site the crew visited or skipped and its location number, is in the single season-coverage roster in **§8** (Ian's 2026 checklist, with the occurrence counts folded in). The season's largest EO was **EO27** (Red Tie South, EO27-5, Figgins, Pleasant Valley, Region 3 loc 37/50, and new sites); the eastern **EO8** (Hammett Hills) was next. The 19th EO is a **new 2026 population (loc 53)** with no official EO number yet — databased under a provisional code (`EO_NEW2026`).
 
@@ -32,26 +32,26 @@ Every location with 2026 records, ordered by EO, with its event, fertile-plant a
 | EO | Location | Events | Fertile plants (counted) | Occurrences (sampled) | % sampled | Seed accessions | Completion | Priority |
 |---|---|---:|---:|---:|---:|---:|---:|---|
 | **EO8** | loc 27 (EO8) | 9 | 39 | 15 | 38% | 15 | 100% | done |
-|  | loc 28 (EO8) | 73 | 681 | 163 | 24% | 122 | 75% | **3** (finish) |
+|  | loc 28 (EO8) | 73 | 681 | 163 | 24% | 162 | 99% | **3** (finish) |
 |  | loc 47 (EO8) | 27 | 1,494 | 94 | 6% | — | 0% | **1** |
-| | *EO8 subtotal — 3 locations* | **109** | **2,214** | **272** | **12%** | **137** | **50%** | |
+| | *EO8 subtotal — 3 locations* | **109** | **2,214** | **272** | **12%** | **177** | **65%** | |
 | **EO18** | loc 16 (EO18-7) | 25 | 365 | 76 | 21% | 76 | 100% | done |
 |  | loc 17 (EO18-7) | 32 | 409 | 103 | 25% | 103 | 100% | done |
 |  | loc 18 (EO18-8) | 18 | 264 | 59 | 22% | 59 | 100% | done |
 |  | loc 19 (EO18-7) | 1 | 2 | 1 | 50% | 1 | 100% | done |
 | | *EO18 subtotal — 4 locations* | **76** | **1,040** | **239** | **23%** | **239** | **100%** | |
-| **EO24** | loc 23 (EO24-2) | 1 | 2 | 1 | 50% | — | 0% | **20** |
+| **EO24** | loc 23 (EO24-2) | 1 | 2 | 1 | 50% | — | 0% | **18** |
 |  | loc 24 (EO24) | 2 | 27 | 5 | 19% | 5 | 100% | done |
 | | *EO24 subtotal — 2 locations* | **3** | **29** | **6** | **21%** | **5** | **83%** | |
-| **EO25** | loc 20 (EO25-A) | 20 | ≥ 887 | 98 | ≤ 11% | 87 | 89% | **2** (finish) |
+| **EO25** | loc 20 (EO25-A) | 20 | ≥ 887 | 98 | ≤ 11% | 90 | 92% | **2** (finish) |
 |  | loc 21 (EO25-B) | 3 | 16 | 8 | 50% | 8 | 100% | done |
-| | *EO25 subtotal — 2 locations* | **23** | **≥ 903** | **106** | **≤ 12%** | **95** | **90%** | |
-| **EO26** | loc 31 (EO26-3) | 4 | 12 | 7 | 58% | — | 0% | **19** |
+| | *EO25 subtotal — 2 locations* | **23** | **≥ 903** | **106** | **≤ 12%** | **98** | **92%** | |
+| **EO26** | loc 31 (EO26-3) | 4 | 12 | 7 | 58% | — | 0% | **17** |
 |  | loc 32 (EO26-3) | 9 | 258 | 37 | 14% | — | 0% | **6** |
-|  | loc 33 (EO26-3) | 5 | 14 | 11 | 79% | — | 0% | **18** |
-|  | loc 34 (EO26-3) | 7 | 82 | 18 | 22% | — | 0% | **10** |
-|  | loc 48 (EO26) | 10 | 35 | 18 | 51% | — | 0% | **14** |
-|  | loc 49 (EO26) | 4 | 19 | 7 | 37% | — | 0% | **16** |
+|  | loc 33 (EO26-3) | 5 | 14 | 11 | 79% | — | 0% | **16** |
+|  | loc 34 (EO26-3) | 7 | 82 | 18 | 22% | — | 0% | **9** |
+|  | loc 48 (EO26) | 10 | 35 | 18 | 51% | — | 0% | **12** |
+|  | loc 49 (EO26) | 4 | 19 | 7 | 37% | — | 0% | **14** |
 | | *EO26 subtotal — 6 locations* | **39** | **420** | **98** | **23%** | **0** | **0%** | |
 | **EO27** | loc 9 (EO27) | 24 | 301 | 79 | 26% | 79 | 100% | done |
 |  | loc 10 (EO27-3) | 2 | 44 | 7 | 16% | 7 | 100% | done |
@@ -59,12 +59,12 @@ Every location with 2026 records, ordered by EO, with its event, fertile-plant a
 |  | loc 12 (EO27RT) | 34 | 455* | 126 | 28%* | — | 0% | **5** |
 |  | loc 37 (EO27-1) | 17 | 191 | 38 | 20% | 38 | 100% | done |
 |  | loc 43 (EO27-5) | 9 | 173 | 33 | 19% | — | 0% | **7** |
-|  | loc 44 (EO27) | 6 | 85 | 17 | 20% | — | 0% | **9** |
-|  | loc 45 (EO27-1) | 7 | 44 | 21 | 48% | — | 0% | **12** |
-|  | loc 46 (EO27-1) | 2 | 53 | 10 | 19% | — | 0% | **11** |
-|  | loc 50 (EO27) | 4 | 42 | 17 | 40% | — | 0% | **13** |
-| | *EO27 subtotal — 10 locations* | **137** | **2,172*** | **473** | **22%*** | **249** | **53%** | |
-| **EO29** | loc 8 (EO29) | 1 | 167 | 9 | 5% | — | 0% | **8** |
+|  | loc 44 (EO27) | 6 | 85 | 17 | 20% | — | 0% | **8** |
+|  | loc 45 (EO27-1) | 7 | 44 | 21 | 48% | — | 0% | **11** |
+|  | loc 46 (EO27-1) | 2 | 53 | 10 | 19% | — | 0% | **10** |
+|  | loc 50 (EO27) | 4 | 42 | 17 | 40% | 17 | 100% | done |
+| | *EO27 subtotal — 10 locations* | **137** | **2,172*** | **473** | **22%*** | **266** | **56%** | |
+| **EO29** | loc 8 (EO29) | 1 | 167 | 9 | 5% | 9 | 100% | done |
 | **EO30** | loc 13 (EO30-1) | 2 | 154 | 16 | 10% | 16 | 100% | done |
 |  | loc 42 (EO30-2) | 9 | 138 | 34 | 25% | 34 | 100% | done |
 |  | loc 51 (EO30-3) | 6 | 152 | 16 | 11% | 16 | 100% | done |
@@ -76,12 +76,12 @@ Every location with 2026 records, ordered by EO, with its event, fertile-plant a
 | **EO61** | loc 38 (EO61) | 8 | 523 | 25 | 5% | — | 0% | **4** |
 | **EO67** | loc 39 (EO67) | 2 | 12 | 6 | 50% | 6 | 100% | done |
 | **EO68** | loc 5 (EO68-3) | 2 | 23 | 10 | 43% | 10 | 100% | done |
-| **EO69** | loc 41 (EO69) | 1 | 26 | 7 | 27% | — | 0% | **15** |
+| **EO69** | loc 41 (EO69) | 1 | 26 | 7 | 27% | — | 0% | **13** |
 | **EO70** | loc 26 (EO70) | 6 | 334 | 42 | 13% | 42 | 100% | done |
-| **EO76** | loc 2 (EO76) | 2 | 16 | 8 | 50% | — | 0% | **17** |
+| **EO76** | loc 2 (EO76) | 2 | 16 | 8 | 50% | — | 0% | **15** |
 | **EO118** | loc 4 (EO118) | 5 | 50 | 25 | 50% | 25 | 100% | done |
 | **EO_NEW2026** | loc 53 (EO_NEW2026) | 1 | 27 | 7 | 26% | 7 | 100% | done |
-| | **TOTAL — 43 locations across 19 EOs** | **486** | **≥ 9,969*** | **1581** | **≤ 16%*** | **1063** | **67%** | |
+| | **TOTAL — 43 locations across 19 EOs** | **486** | **≥ 9,969*** | **1581** | **≤ 16%*** | **1132** | **72%** | |
 
 *Completion* = seed accessions ÷ occurrences: the share of sampled plants whose seeds are cleaned, weighed and loaded with a germplasmID (Stage C). *Priority* = cleaning order for the locations still to finish, **ranked by fertile plants counted** (1 = largest population), so large locations come first. "done" = all sampled plants have a seed accession. "finish" = partly loaded, with the rest actionable. "cleaned — not yet imaged" = seeds already cleaned (loc 17), but the envelopes have not been photographed yet, so nothing is loaded. "envelopes missing" = the remaining plants' event envelopes are not in hand, so there is nothing to clean or image until they are found (none at present; see #22).
 
@@ -96,9 +96,9 @@ Seed processing runs after the season: each plant's seeds are cleaned and weighe
 | EO | Location | Occurrences (sampled) | Seed accessions | Remaining | Seed (g) | Status | Phase 5 gap |
 |---|---|---:|---:|---:|---:|---|---:|
 | **EO8** | loc 27 (EO8) | 15 | 15 | 0 | 2.29 | complete | 3 |
-|  | loc 28 (EO8) | 163 | 122 | 41 | 15.50 | partial — occ 3412 no germplasmID (#21); July-14 events 592–610 not yet imaged | 5 |
+|  | loc 28 (EO8) | 163 | 162 | 1 | 21.74 | partial — occ 3412 no germplasmID (#21) | 5 |
 |  | loc 47 (EO8) | 94 | — | 94 | — | not yet imaged |  |
-| | *EO8 subtotal — 3 locations* | **272** | **137** | **135** | **17.79** | | |
+| | *EO8 subtotal — 3 locations* | **272** | **177** | **95** | **24.03** | | |
 | **EO18** | loc 16 (EO18-7) | 76 | 76 | 0 | 34.06 | complete | 1 |
 |  | loc 17 (EO18-7) | 103 | 103 | 0 | 24.36 | complete |  |
 |  | loc 18 (EO18-8) | 59 | 59 | 0 | 14.10 | complete | 2 |
@@ -107,9 +107,9 @@ Seed processing runs after the season: each plant's seeds are cleaned and weighe
 | **EO24** | loc 23 (EO24-2) | 1 | — | 1 | — | not yet imaged |  |
 |  | loc 24 (EO24) | 5 | 5 | 0 | 0.23 | complete |  |
 | | *EO24 subtotal — 2 locations* | **6** | **5** | **1** | **0.23** | | |
-| **EO25** | loc 20 (EO25-A) | 98 | 87 | 11 | 30.88 | partial — events 351, 362, 363 not yet imaged (11 plants) | 1 |
+| **EO25** | loc 20 (EO25-A) | 98 | 90 | 8 | 31.84 | partial — envelopes of events 362, 363 not found (8 plants; #30) | 1 |
 |  | loc 21 (EO25-B) | 8 | 8 | 0 | 1.01 | complete |  |
-| | *EO25 subtotal — 2 locations* | **106** | **95** | **11** | **31.89** | | |
+| | *EO25 subtotal — 2 locations* | **106** | **98** | **8** | **32.85** | | |
 | **EO26** | loc 31 (EO26-3) | 7 | — | 7 | — | not yet imaged |  |
 |  | loc 32 (EO26-3) | 37 | — | 37 | — | not yet imaged | 7 |
 |  | loc 33 (EO26-3) | 11 | — | 11 | — | not yet imaged |  |
@@ -126,9 +126,9 @@ Seed processing runs after the season: each plant's seeds are cleaned and weighe
 |  | loc 44 (EO27) | 17 | — | 17 | — | not yet imaged |  |
 |  | loc 45 (EO27-1) | 21 | — | 21 | — | not yet imaged |  |
 |  | loc 46 (EO27-1) | 10 | — | 10 | — | not yet imaged |  |
-|  | loc 50 (EO27) | 17 | — | 17 | — | not yet imaged |  |
-| | *EO27 subtotal — 10 locations* | **473** | **249** | **224** | **57.59** | | |
-| **EO29** | loc 8 (EO29) | 9 | — | 9 | — | not yet imaged |  |
+|  | loc 50 (EO27) | 17 | 17 | 0 | 3.27 | complete |  |
+| | *EO27 subtotal — 10 locations* | **473** | **266** | **207** | **60.86** | | |
+| **EO29** | loc 8 (EO29) | 9 | 9 | 0 | 0.32 | complete |  |
 | **EO30** | loc 13 (EO30-1) | 16 | 16 | 0 | 2.43 | complete |  |
 |  | loc 42 (EO30-2) | 34 | 34 | 0 | 7.91 | complete |  |
 |  | loc 51 (EO30-3) | 16 | 16 | 0 | 0.60 | complete |  |
@@ -145,18 +145,18 @@ Seed processing runs after the season: each plant's seeds are cleaned and weighe
 | **EO76** | loc 2 (EO76) | 8 | — | 8 | — | not yet imaged | 10 |
 | **EO118** | loc 4 (EO118) | 25 | 25 | 0 | 5.45 | complete |  |
 | **EO_NEW2026** | loc 53 (EO_NEW2026) | 7 | 7 | 0 | 0.61 | complete |  |
-| | **TOTAL — 43 locations** | **1581** | **1063** | **518** | **255.61** | | **76** |
+| | **TOTAL — 43 locations** | **1581** | **1132** | **449** | **266.40** | | **76** |
 
 *Phase 5 gap total (76) also counts locations with no 2026 records: loc 35 (EO26-2, 5), loc 29 (EO8, 2), loc 30 (EO26-1, 2).*
 
 **Status at a glance (2026-11-26):**
-- **1,063 plants cleaned and loaded, 518 remaining.**
-- **23 locations complete:** loc 1, 3, 4, 5, 6, 9, 10, 11, 13, 16, 17, 18, 19, 21, 24, 26, 27, 37, 39, 42, 51, 52, 53. No cells are held: every ambiguous value was settled against the envelope photos.
-- **2 partial** (52 plants still to process):
-  - **loc 20:** events 351, 362 and 363 not yet imaged (11 plants: 2665–2667, 2710–2717).
-  - **loc 28:** July-14 events 592–610 (40 plants) not yet imaged, plus occ 3412, which has a weight but no germplasmID (#21).
-- **18 locations not yet imaged** (466 plants). Whether their seeds have been cleaned is not yet recorded.
-- **Who cleaned:** each germplasm (one mother plant) has exactly one cleaner, recorded in `Germplasm.personID`. **1,002 of 1,063** have one so far: Ian Robertson 230, Peggy Martinez 184, Sam Billingsley 112, Isaac Carretero 103, Alex Scott 81, Lizzie Berrier 81, Jayden Yun 73, Ashley Zahurak 64, Teo Geisler 49, Kylie Stear 17, Megan Marty 7; initials CR (1) still to be identified. Full ranking with grams, estimated seeds and a per-location breakdown: **[seed-cleaner leaderboard](SEED_CLEANERS_2026.md)**.
+- **1,132 plants cleaned and loaded, 449 remaining.**
+- **25 locations complete:** loc 1, 3, 4, 5, 6, 8, 9, 10, 11, 13, 16, 17, 18, 19, 21, 24, 26, 27, 37, 39, 42, 50, 51, 52, 53. No cells are held: every ambiguous value was settled against the envelope photos.
+- **2 partial** (9 plants still to process):
+  - **loc 20:** the envelopes of events 362 and 363 (8 plants: 2710–2717) were not found in a search on 2026-12-01; the plants are tagged `SEED ENVELOPE NOT FOUND` (#30). Event 351's envelope turned up in the location 28 bundle and is loaded.
+  - **loc 28:** only occ 3412 is left; it has a weight but no germplasmID (#21).
+- **16 locations not yet imaged** (440 plants). Whether their seeds have been cleaned is not yet recorded.
+- **Who cleaned:** each germplasm (one mother plant) has exactly one cleaner, recorded in `Germplasm.personID`. **1,071 of 1,132** have one so far: Ian Robertson 268, Peggy Martinez 191, Sam Billingsley 114, Isaac Carretero 112, Alex Scott 81, Lizzie Berrier 81, Jayden Yun 73, Ashley Zahurak 68, Teo Geisler 50, Kylie Stear 22, Megan Marty 10; initials CR (1) still to be identified. Full ranking with grams, estimated seeds and a per-location breakdown: **[seed-cleaner leaderboard](SEED_CLEANERS_2026.md)**.
   - **Where these come from:** mostly the initials written on the envelopes. A single set of initials covers every row only when all entries are in the same pen colour.
   - **Handwriting samples:** Ian's envelopes were identified against a confirmed sample of his handwriting, and location 27 was credited to Peggy the same way. On 2026-10-20, samples from the newly initialled sheets attributed 7 more envelopes to Lizzie (4) and Jayden (3). All were confirmed by Sven.
   - **The remaining 61** are listed by proposed cleaner, with images, in #31 for the team to confirm (Ian's confirmed list of 2026-11-26 resolved 38; see also #24), together with how the handwriting-sample method can resolve them.
@@ -170,25 +170,23 @@ The SRK pipeline's Phase 5 ([`svenbuerki/SRK_bioinformatics`](https://github.com
 | Rank | Location | Fertile plants counted | Sampled plants still to process | Phase 5 gap (mothers) | Note |
 |---:|---|---:|---:|---:|---|
 | **1** | loc 47 (EO8) | 1,494 | 94 | — | New 2026 location (not in Phase 5's 2025 list) |
-| **2** | loc 20 (EO25-A) | ≥ 887 | 11 | 1 | Includes one event counted as ">200"; 87 loaded; events 351, 362, 363 not yet imaged |
-| **3** | loc 28 (EO8) | 681 | 41 | 5 | July-14 events 592–610; plus occ 3412 (#21) |
+| **2** | loc 20 (EO25-A) | ≥ 887 | 8 | 1 | Includes one event counted as ">200"; 90 loaded; envelopes of events 362, 363 not found (#30) |
+| **3** | loc 28 (EO8) | 681 | 1 | 5 | only occ 3412 left (#21) |
 | **4** | loc 38 (EO61) | 523 | 25 | — |  |
 | **5** | loc 12 (EO27RT) | 455* | 126 | 7 | One of the six locations Phase 5 names as short |
 | **6** | loc 32 (EO26-3) | 258 | 37 | 7 | Same EO as pilot partner B2 (loc 34) |
 | **7** | loc 43 (EO27-5) | 173 | 33 | — |  |
-| **8** | loc 8 (EO29) | 167 | 9 | — | Anchor of recommended pilot B1 (417 adults in one deme) |
-| **9** | loc 44 (EO27) | 85 | 17 | — |  |
-| **10** | loc 34 (EO26-3) | 82 | 18 | 1 | Partner in pilot option B2 |
-| **11** | loc 46 (EO27-1) | 53 | 10 | — |  |
-| **12** | loc 45 (EO27-1) | 44 | 21 | — |  |
-| **13** | loc 50 (EO27) | 42 | 17 | — |  |
-| **14** | loc 48 (EO26) | 35 | 18 | — |  |
-| **15** | loc 41 (EO69) | 26 | 7 | — |  |
-| **16** | loc 49 (EO26) | 19 | 7 | — |  |
-| **17** | loc 2 (EO76) | 16 | 8 | 10 | EO76 validation site; only 16 fertile plants in 2026, so the gap can't close this year |
-| **18** | loc 33 (EO26-3) | 14 | 11 | — |  |
-| **19** | loc 31 (EO26-3) | 12 | 7 | — |  |
-| **20** | loc 23 (EO24-2) | 2 | 1 | — |  |
+| **8** | loc 44 (EO27) | 85 | 17 | — |  |
+| **9** | loc 34 (EO26-3) | 82 | 18 | 1 | Partner in pilot option B2 |
+| **10** | loc 46 (EO27-1) | 53 | 10 | — |  |
+| **11** | loc 45 (EO27-1) | 44 | 21 | — |  |
+| **12** | loc 48 (EO26) | 35 | 18 | — |  |
+| **13** | loc 41 (EO69) | 26 | 7 | — |  |
+| **14** | loc 49 (EO26) | 19 | 7 | — |  |
+| **15** | loc 2 (EO76) | 16 | 8 | 10 | EO76 validation site; only 16 fertile plants in 2026, so the gap can't close this year |
+| **16** | loc 33 (EO26-3) | 14 | 11 | — |  |
+| **17** | loc 31 (EO26-3) | 12 | 7 | — |  |
+| **18** | loc 23 (EO24-2) | 2 | 1 | — |  |
 | — | loc 35 (EO26-2, pilot partner **B1**), loc 29, loc 30 | — | 0 | 5 / 2 / 2 | **No 2026 collection** (loc 35 not visited; 29 and 30 had no seed). B1 still relies on its 8 mothers from 2025 |
 
 *Phase 5 gap "—" = no shortfall, or a location not in Phase 5's 2025 list (new 2026 locations 41–53).*
@@ -250,7 +248,7 @@ The recurring 2026 theme — IDs reused across years and across field days — k
 
 ## 7. Data products
 
-- `LEPA_SQL.db` — **Locations 52, Events 723, Occurrences 3,797, Multimedia 4,324, Phenotyping 2,312, Germplasm 1,848** (785 from 2025 + 1,063 from 2026), including all prior-year data, the full 2026 season, the genotyping integration and the 2026 seed accessions so far.
+- `LEPA_SQL.db` — **Locations 52, Events 723, Occurrences 3,797, Multimedia 4,351, Phenotyping 2,312, Germplasm 1,917** (785 from 2025 + 1,132 from 2026), including all prior-year data, the full 2026 season, the genotyping integration and the 2026 seed accessions so far.
 - `staging_2026/` — reviewed staging + the 3 override files + `stageB_*` staging.
 - Scripts: `germplasm_seeds.py` (Stage C, seed sheets → `Germplasm`, with registry, `--report`, and `--cleaner-worksheet` / `--assign-cleaners` for cleaner attribution), `seed_cleaners_report.py` (cleaner leaderboard), `field_forms_ocr.py` (Stage A), `stageB_load.py` (Stage B linking — the forms-first loader), `verify_event_barcodes.py` (event barcode ground-truthing), `01_ingest_register.py` (image ingest).
 
@@ -611,3 +609,19 @@ per-row initials), the 59 envelopes still holding unassigned germplasm were comp
 are the blue-ink weights in the envelopes that could not be separated by handwriting). #47 is not Ian's and
 #40 is not Isaac's. 1406 was claimed by both; Ian then read the envelope by pen colour and the photo agrees (1406 red → Ian, 1407 blue → Isaac). Their suggestion that weights without a leading
 zero are Teo's (1316–1319, 1324, 1333, 1334, 1348) waits for Teo. Peggy then claimed 1158–1160 (proposed for Jayden), and Kylie said 1563 is not hers. On 2026-12-01 Teo claimed the open germplasm of nine envelopes plus seven more (+30), Alex claimed 1467–1471 (+5), and Sam said 1351, 1545, 1155 and 1157 are not his, so the rest of his proposals were credited to him (+14). 61 germplasm remain open.
+
+
+### 2026-12-01 — locations 50 and 8 complete; location 28 part 2; event 351 found
+
+28 photos (Sven): 25 seed sheets, the location forms of locations 50 and 8, and the cover of the
+"Location 0028, Part 2" folder. **69 plants, 15.8 g**, all with per-row or per-sheet initials.
+- **Location 50 (EO27) and location 8 (EO29) are complete** (17 and 9 plants).
+- **Location 28:** the July-14 events are loaded; 162 of 163 plants, only occ 3412 (#21) left.
+- **Location 20:** event 351's envelope (2665–2667, germplasm 2039–2041) was misfiled in the location 28
+  bundle. Events 362 and 363 (8 plants) are still not found (#30).
+- **Issue #28 answered:** germplasm 1935–1939 and 2006–2008 are on location 50's envelopes.
+- **Event 604 correction (Sven):** its envelope lists plants 3552–3554, a field-form error (5 written for 3)
+  copied by the cleaner. The board photos read OC 3532–3534, EV 0604, L#28, while 3552–3554 are location 27
+  plants with their own germplasm. Germplasm 2078–2080 were loaded on 3532–3534, with a remark on each plant.
+- Eight weights were confirmed by Sven from the photos. The location-form check was waived for locations 28
+  and 20, whose forms were photographed with earlier batches.
