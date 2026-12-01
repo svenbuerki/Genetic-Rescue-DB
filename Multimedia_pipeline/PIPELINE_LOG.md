@@ -1136,3 +1136,19 @@
 - Weights confirmed by Sven: 3759 0.1556, 3760 0.2691, 3538 0.1365, 3542 0.0534, 3509 0.0060, 3510 0.0216, 3839 0.0650, 3842 0.1003. Seed notes → events 601, 605, 715. Location-form check waived (--allow-missing-location-form) for locs 28/20 (forms photographed with earlier batches). Multimedia check OK (27 registered). 1132/1581; 1071 with cleaner, 61 open.
 - #28 answered (comment); #30: event 351 found (comment + title → events 362, 363).
 - #28 closed. #30: refiling note for event 351 (from loc 28 part 2 folder, between events 595 and 596, back to loc 20).
+- Germplasm 1721 (occ 2563, 'CR') → Alex Scott (personID 7), Sven 2026-12-01; placeholder Persons 11 (CR) now has 0 germplasm. #29 comment. Backup `LEPA_SQL.db.bak-cr-alex-20261201`.
+
+## 20261201-222718 — germplasm_seeds --load germplasm_results_20261201b.json
+- staged 8 rows (OK 8, FLAG 0, NO_SEED 0, LOADED 0, SKIP 0); acquisitionDate sources {'sheet': 4, 'photo': 4}; 0 events incomplete. Review staging_2026/germplasm_staging.csv.
+
+## 20261201-222722 — germplasm_seeds --commit --apply
+- inserted 8 Germplasm rows (seed sheets → occurrenceID FK); 0 held as FLAG; 0 seed-quality notes appended to Events.eventRemarks; 0 loaded rows backfilled (personID/acquisitionDate); new placeholder Persons none; acquisitionDate = photo-date proxy for 4 rows (issue #20). Backup `LEPA_SQL.db.bak-germplasm-20261201-222722`.
+
+## 20261201-222722 — germplasm_seeds --sheets-mm --apply
+- linked 2 seed-sheet / location-form images to Multimedia (Event tableID 11 / Location tableID 9), copied as LEPA_<date>_<sha8>.jpg. Backup `LEPA_SQL.db.bak-germplasmmm-20261201-222722`.
+
+## 20261201 — location 20 events 362 and 363 found (Stage C)
+- PXL_20261201_203252689 (event 362) + 203247819 (event 363), found by Sven. +8 via germplasm_seeds: 1635–1638 → 2710–2713 (EB), 1624–1627 → 2714–2717 (no initials). Weights 0.8502 (2714) and 0.2012 (2717) confirmed by Sven.
+- **Germplasm 1639** (event 362 row 5, plant 2714, weight written "missing"): on Sven's decision inserted directly with NULL weight/estimates (EB, 10-02-2026). Plant 2714 therefore has two germplasm records (1624 = its seeds, 1639 = no weight); occurrence 2714 and event 362 remarks explain why; override row added. Backup `LEPA_SQL.db.bak-1639-20261201`.
+- SEED ENVELOPE NOT FOUND remarks removed from 2710–2717. Location 20 complete (98/98). 1141 accessions on 1140 plants; 1076 with cleaner, 65 open.
+- #29 and #30 closed (2026-12-01).
