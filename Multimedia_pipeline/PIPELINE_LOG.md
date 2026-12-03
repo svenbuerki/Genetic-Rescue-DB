@@ -1152,3 +1152,18 @@
 - **Germplasm 1639** (event 362 row 5, plant 2714, weight written "missing"): on Sven's decision inserted directly with NULL weight/estimates (EB, 10-02-2026). Plant 2714 therefore has two germplasm records (1624 = its seeds, 1639 = no weight); occurrence 2714 and event 362 remarks explain why; override row added. Backup `LEPA_SQL.db.bak-1639-20261201`.
 - SEED ENVELOPE NOT FOUND remarks removed from 2710–2717. Location 20 complete (98/98). 1141 accessions on 1140 plants; 1076 with cleaner, 65 open.
 - #29 and #30 closed (2026-12-01).
+
+## 20261203-210657 — germplasm_seeds --load germplasm_results_20261203a.json
+- staged 18 rows (OK 15, FLAG 3, NO_SEED 0, LOADED 0, SKIP 0); acquisitionDate sources {'sheet': 18}; 0 events incomplete. Review staging_2026/germplasm_staging.csv.
+
+## 20261203-211040 — germplasm_seeds --load germplasm_results_20261203a.json
+- staged 18 rows (OK 18, FLAG 0, NO_SEED 0, LOADED 0, SKIP 0); acquisitionDate sources {'sheet': 18}; 0 events incomplete. Review staging_2026/germplasm_staging.csv.
+
+## 20261203-211040 — germplasm_seeds --commit --apply
+- inserted 18 Germplasm rows (seed sheets → occurrenceID FK); 0 held as FLAG; 1 seed-quality notes appended to Events.eventRemarks; 0 loaded rows backfilled (personID/acquisitionDate); new placeholder Persons none; acquisitionDate = photo-date proxy for 0 rows (issue #20). Backup `LEPA_SQL.db.bak-germplasm-20261203-211040`.
+
+## 20261203-211040 — germplasm_seeds --sheets-mm --apply
+- linked 8 seed-sheet / location-form images to Multimedia (Event tableID 11 / Location tableID 9), copied as LEPA_<date>_<sha8>.jpg. Backup `LEPA_SQL.db.bak-germplasmmm-20261203-211040`.
+
+## 20261203 — location 34 seed sheets (Stage C); location 34 complete
+- IMG_8227–8234 (Peggy; HEIC → JPEG): loc 34 location form + 7 seed sheets (events 665–671) → +18 Germplasm (2108–2125; 1.49 g). Cleaners IC 7, AZ 6, JY 4, SB 1. Event 667: cleaner's "* Swapped Germplasm" correction of rows 1/8 accepted (3721 → 2111, 3714 → 2118; Sven confirmed), remark on both plants (backup `LEPA_SQL.db.bak-swap667-20261203`). 3728 weight 0.0542 confirmed by Sven. Seed note → event 671. Multimedia check OK (8). Loc 34 complete (18/18). 1159 accessions on 1158 plants; 1094 with cleaner, 65 open.
