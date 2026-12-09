@@ -19,7 +19,7 @@
 | **Events** (slick spots) | **486** | each with GPS + habitat/condition + associated taxa (incl. a few data-only, seedless slick spots at EO61 and EO30-3) |
 | **Locations** | revisits + 13 new: EO69 (41), EO30-2 (42), EO27-5 (43), EO27 (44), EO27-1 (45, 46), EO8 (47), EO26 (48, 49), EO27 (50), EO30-3 (51), EO30-4 (52), new 2026 population (53) | thirteen genuinely new sites this season; the rest are revisits (link, no insert). |
 | **Plant images** phenotyped | **1,571 / 1,581 (99%)** | each has a linked board image; measured height/crown/size class |
-| **Seed accessions** (`Germplasm`) | **1,194 / 1,581 (76%)** | seeds cleaned, weighed and given a germplasmID (1,195 accessions: plant 2714 has two); 274.8 g ≈ 645,000 seeds. 31 of 43 locations imaged so far (30 complete). Tally and priorities: below; who cleaned what: [leaderboard](SEED_CLEANERS_2026.md). |
+| **Seed accessions** (`Germplasm`) | **1,194 / 1,581 (76%)** | seeds cleaned, weighed and given a germplasmID (1,195 accessions: plant 2714 has two); 274.8 g ≈ 645,000 seeds. 31 of 43 locations started (30 complete); the other 12 are not yet cleaned. Tally and priorities: below; who cleaned what: [leaderboard](SEED_CLEANERS_2026.md). |
 
 The **1,581 occurrences span 19 EOs**; the full per-EO yield, together with every site the crew visited or skipped and its location number, is in the single season-coverage roster in **§8** (Ian's 2026 checklist, with the occurrence counts folded in). The season's largest EO was **EO27** (Red Tie South, EO27-5, Figgins, Pleasant Valley, Region 3 loc 37/50, and new sites); the eastern **EO8** (Hammett Hills) was next. The 19th EO is a **new 2026 population (loc 53)** with no official EO number yet — databased under a provisional code (`EO_NEW2026`).
 
@@ -83,7 +83,7 @@ Every location with 2026 records, ordered by EO, with its event, fertile-plant a
 | **EO_NEW2026** | loc 53 (EO_NEW2026) | 1 | 27 | 7 | 26% | 7 | 100% | done |
 | | **TOTAL — 43 locations across 19 EOs** | **486** | **≥ 9,969*** | **1581** | **≤ 16%*** | **1194** | **76%** | |
 
-*Completion* = seed accessions ÷ occurrences: the share of sampled plants whose seeds are cleaned, weighed and loaded with a germplasmID (Stage C). *Priority* = cleaning order for the locations still to finish, **ranked by fertile plants counted** (1 = largest population), so large locations come first. "done" = all sampled plants have a seed accession. "finish" = partly loaded, with the rest actionable. "cleaned — not yet imaged" = seeds already cleaned (loc 17), but the envelopes have not been photographed yet, so nothing is loaded. "envelopes missing" = the remaining plants' event envelopes are not in hand, so there is nothing to clean or image until they are found (none at present; see #22).
+*Completion* = seed accessions ÷ occurrences: the share of sampled plants whose seeds are cleaned, weighed and loaded with a germplasmID (Stage C). *Priority* = cleaning order for the locations still to finish, **ranked by fertile plants counted** (1 = largest population), so large locations come first. "done" = all sampled plants have a seed accession. "finish" = partly loaded, with the rest actionable. "not yet cleaned" = no envelope of the location has been cleaned yet. Envelopes are photographed right after cleaning, so *not photographed* means *not cleaned* (Sven, 2026-12-09). "envelopes missing" = the remaining plants' event envelopes are not in hand, so there is nothing to clean or image until they are found (none at present; see #22).
 
 **Two different numbers.** *Fertile plants (counted)* = **every** fertile (flowering/fruiting) plant counted at the event, summed per location (`Events.organismQuantityFertile`). This is the local census of potential mothers and pollen donors. *Occurrences (sampled)* = the plants we actually **sampled** (barcoded, photographed and seed-collected), one row each in `Occurrences`. *% sampled* = occurrences ÷ fertile plants: the share of the breeding population we hold seed from. ≥ = one event recorded as ">200" (loc 20, event 356), counted as 200. \* = total excludes events with no fertile count on the form (loc 11: events 503, 504, 520, 521; loc 12: event 424). Their sampled plants are still counted, so % sampled for \* rows is an **overestimate**. For ≥ rows, % sampled is an upper bound. Free-text counts were read from their leading number (loc 26, e.g. "98 - 17 failed, 81 fruited" → 98).
 
@@ -97,21 +97,21 @@ Seed processing runs after the season: each plant's seeds are cleaned and weighe
 |---|---|---:|---:|---:|---:|---|---:|
 | **EO8** | loc 27 (EO8) | 15 | 15 | 0 | 2.29 | complete | 3 |
 |  | loc 28 (EO8) | 163 | 162 | 1 | 21.74 | partial — occ 3412 no germplasmID (#21) | 5 |
-|  | loc 47 (EO8) | 94 | — | 94 | — | not yet imaged |  |
+|  | loc 47 (EO8) | 94 | — | 94 | — | not yet cleaned |  |
 | | *EO8 subtotal — 3 locations* | **272** | **177** | **95** | **24.03** | | |
 | **EO18** | loc 16 (EO18-7) | 76 | 76 | 0 | 34.06 | complete | 1 |
 |  | loc 17 (EO18-7) | 103 | 103 | 0 | 24.36 | complete |  |
 |  | loc 18 (EO18-8) | 59 | 59 | 0 | 14.10 | complete | 2 |
 |  | loc 19 (EO18-7) | 1 | 1 | 0 | 0.18 | complete |  |
 | | *EO18 subtotal — 4 locations* | **239** | **239** | **0** | **72.70** | | |
-| **EO24** | loc 23 (EO24-2) | 1 | — | 1 | — | not yet imaged |  |
+| **EO24** | loc 23 (EO24-2) | 1 | — | 1 | — | not yet cleaned |  |
 |  | loc 24 (EO24) | 5 | 5 | 0 | 0.23 | complete |  |
 | | *EO24 subtotal — 2 locations* | **6** | **5** | **1** | **0.23** | | |
 | **EO25** | loc 20 (EO25-A) | 98 | 98 | 0 | 34.49 | complete (plant 2714 also has germplasm 1639 with no weight) | 1 |
 |  | loc 21 (EO25-B) | 8 | 8 | 0 | 1.01 | complete |  |
 | | *EO25 subtotal — 2 locations* | **106** | **106** | **0** | **35.50** | | |
-| **EO26** | loc 31 (EO26-3) | 7 | — | 7 | — | not yet imaged |  |
-|  | loc 32 (EO26-3) | 37 | — | 37 | — | not yet imaged | 7 |
+| **EO26** | loc 31 (EO26-3) | 7 | — | 7 | — | not yet cleaned |  |
+|  | loc 32 (EO26-3) | 37 | — | 37 | — | not yet cleaned | 7 |
 |  | loc 33 (EO26-3) | 11 | 11 | 0 | 2.36 | complete |  |
 |  | loc 34 (EO26-3) | 18 | 18 | 0 | 1.49 | complete | 1 |
 |  | loc 48 (EO26) | 18 | 18 | 0 | 1.10 | complete |  |
@@ -120,12 +120,12 @@ Seed processing runs after the season: each plant's seeds are cleaned and weighe
 | **EO27** | loc 9 (EO27) | 79 | 79 | 0 | 20.27 | complete | 1 |
 |  | loc 10 (EO27-3) | 7 | 7 | 0 | 0.03 | complete |  |
 |  | loc 11 (EO27-1) | 125 | 125 | 0 | 30.26 | complete | 5 |
-|  | loc 12 (EO27RT) | 126 | — | 126 | — | not yet imaged | 7 |
+|  | loc 12 (EO27RT) | 126 | — | 126 | — | not yet cleaned | 7 |
 |  | loc 37 (EO27-1) | 38 | 38 | 0 | 7.03 | complete | 14 |
-|  | loc 43 (EO27-5) | 33 | — | 33 | — | not yet imaged |  |
-|  | loc 44 (EO27) | 17 | — | 17 | — | not yet imaged |  |
-|  | loc 45 (EO27-1) | 21 | — | 21 | — | not yet imaged |  |
-|  | loc 46 (EO27-1) | 10 | — | 10 | — | not yet imaged |  |
+|  | loc 43 (EO27-5) | 33 | — | 33 | — | not yet cleaned |  |
+|  | loc 44 (EO27) | 17 | — | 17 | — | not yet cleaned |  |
+|  | loc 45 (EO27-1) | 21 | — | 21 | — | not yet cleaned |  |
+|  | loc 46 (EO27-1) | 10 | — | 10 | — | not yet cleaned |  |
 |  | loc 50 (EO27) | 17 | 17 | 0 | 3.27 | complete |  |
 | | *EO27 subtotal — 10 locations* | **473** | **266** | **207** | **60.86** | | |
 | **EO29** | loc 8 (EO29) | 9 | 9 | 0 | 0.32 | complete |  |
@@ -137,12 +137,12 @@ Seed processing runs after the season: each plant's seeds are cleaned and weighe
 | **EO32** | loc 6 (EO32) | 137 | 137 | 0 | 28.70 | complete | 6 |
 | **EO38** | loc 1 (EO38) | 37 | 37 | 0 | 17.90 | complete | 2 |
 | **EO52** | loc 3 (EO52) | 1 | 1 | 0 | 0.25 | complete |  |
-| **EO61** | loc 38 (EO61) | 25 | — | 25 | — | not yet imaged |  |
+| **EO61** | loc 38 (EO61) | 25 | — | 25 | — | not yet cleaned |  |
 | **EO67** | loc 39 (EO67) | 6 | 6 | 0 | 0.53 | complete | 2 |
 | **EO68** | loc 5 (EO68-3) | 10 | 10 | 0 | 3.10 | complete |  |
-| **EO69** | loc 41 (EO69) | 7 | — | 7 | — | not yet imaged |  |
+| **EO69** | loc 41 (EO69) | 7 | — | 7 | — | not yet cleaned |  |
 | **EO70** | loc 26 (EO70) | 42 | 42 | 0 | 7.13 | complete |  |
-| **EO76** | loc 2 (EO76) | 8 | — | 8 | — | not yet imaged | 10 |
+| **EO76** | loc 2 (EO76) | 8 | — | 8 | — | not yet cleaned | 10 |
 | **EO118** | loc 4 (EO118) | 25 | 25 | 0 | 5.45 | complete |  |
 | **EO_NEW2026** | loc 53 (EO_NEW2026) | 7 | 7 | 0 | 0.61 | complete |  |
 | | **TOTAL — 43 locations** | **1581** | **1194** | **387** | **274.75** | | **76** |
@@ -153,7 +153,7 @@ Seed processing runs after the season: each plant's seeds are cleaned and weighe
 - **1,194 plants cleaned and loaded, 387 remaining.**
 - **30 locations complete:** loc 1, 3, 4, 5, 6, 8, 9, 10, 11, 13, 16, 17, 18, 19, 20, 21, 24, 26, 27, 33, 34, 37, 39, 42, 48, 49, 50, 51, 52, 53. No cells are held: every ambiguous value was settled against the envelope photos.
 - **1 partial:** loc 28, only occ 3412 is left; it has a weight but no germplasmID (#21).
-- **12 locations not yet imaged** (386 plants). Whether their seeds have been cleaned is not yet recorded.
+- **12 locations not yet cleaned** (386 plants). Envelopes are photographed as soon as they are cleaned, so a location with no photographed envelopes has not been cleaned yet.
 - **Who cleaned:** each germplasm (one mother plant) has exactly one cleaner, recorded in `Germplasm.personID`. **1,130 of 1,195** have one so far: Ian Robertson 268, Peggy Martinez 191, Isaac Carretero 122, Sam Billingsley 115, Lizzie Berrier 105, Alex Scott 82, Ashley Zahurak 82, Jayden Yun 79, Teo Geisler 50, Kylie Stear 22, Megan Marty 14. (The "CR" envelope was credited to Alex on 2026-12-01.) Full ranking with grams, estimated seeds and a per-location breakdown: **[seed-cleaner leaderboard](SEED_CLEANERS_2026.md)**.
   - **Where these come from:** mostly the initials written on the envelopes. A single set of initials covers every row only when all entries are in the same pen colour.
   - **Handwriting samples:** Ian's envelopes were identified against a confirmed sample of his handwriting, and location 27 was credited to Peggy the same way. On 2026-10-20, samples from the newly initialled sheets attributed 7 more envelopes to Lizzie (4) and Jayden (3). All were confirmed by Sven.

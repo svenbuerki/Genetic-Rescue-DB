@@ -1182,3 +1182,4 @@
 
 ## 20261209 — locations 33, 48, 49 seed sheets (Stage C); all three complete
 - PXL_20261209_220122285–220436792 (22 photos, Sven; transcribed by 2 read-only agents, every row validated vs DB): 3 location forms (33, 48, 49) + 19 seed sheets → +36 Germplasm (2126–2161, continuous; 4.21 g). Loc 33 (11), 48 (18), 49 (7) complete. Cleaners EB 19, AZ 8, MM 4, IC 3, JY 2. Weights confirmed by Sven: 3703 0.0736, 3748 0.0483. Germ 2138 plant number written '373/' → 3731 (Sven; event 673's only plant). Multimedia check OK (22). 1195 accessions on 1194 plants; 1130 with cleaner, 65 open.
+- Wording (Sven 2026-12-09): envelopes are photographed right after cleaning, so 'not photographed' = 'not yet cleaned'. REPORT §1 tables/status and DATA_QUALITY relabelled from 'not yet imaged' to 'not yet cleaned'.

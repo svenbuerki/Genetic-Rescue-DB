@@ -84,8 +84,7 @@ lots.
 - **Cleaners to assign:** 244 germplasm on 64 envelopes →
   **[#24](https://github.com/svenbuerki/Genetic-Rescue-DB/issues/24)**.
 - **Held cells:** none. All 17 were settled against the envelope photos by Sven on 2026-10-25 (2523's 4.4411 g is confirmed real). Occ 2525's envelope initials read "mm": Megan Marty (MM), corrected from Peggy on 2026-11-21.
-- **Not yet imaged:** location 20's events 348, 350–352, 357, 358, 362–364 (60 plants), location 28's July 14 events 592–610 (40 plants) and 20 other 2026 locations (628
-  plants). `germplasm_seeds.py --report` lists the remaining events per location.
+- **Not yet cleaned (2026-12-09):** 12 locations, 386 plants (47, 38, 12, 32, 43, 44, 46, 45, 41, 2, 31, 23), plus location 28's occ 3412 (#21). Envelopes are photographed right after cleaning, so a location with no photographed envelopes has not been cleaned yet. `germplasm_seeds.py --report` lists the remaining events per location.
 
 ## July 21 2026 — EO30 Simco Rd (loc 51/52) + a new 2026 population (loc 53) — FINAL day (loaded 2026-07-21)
 
