@@ -1167,3 +1167,18 @@
 
 ## 20261203 — location 34 seed sheets (Stage C); location 34 complete
 - IMG_8227–8234 (Peggy; HEIC → JPEG): loc 34 location form + 7 seed sheets (events 665–671) → +18 Germplasm (2108–2125; 1.49 g). Cleaners IC 7, AZ 6, JY 4, SB 1. Event 667: cleaner's "* Swapped Germplasm" correction of rows 1/8 accepted (3721 → 2111, 3714 → 2118; Sven confirmed), remark on both plants (backup `LEPA_SQL.db.bak-swap667-20261203`). 3728 weight 0.0542 confirmed by Sven. Seed note → event 671. Multimedia check OK (8). Loc 34 complete (18/18). 1159 accessions on 1158 plants; 1094 with cleaner, 65 open.
+
+## 20261209-222034 — germplasm_seeds --load germplasm_results_20261209a.json
+- staged 36 rows (OK 34, FLAG 2, NO_SEED 0, LOADED 0, SKIP 0); acquisitionDate sources {'sheet': 36}; 0 events incomplete. Review staging_2026/germplasm_staging.csv.
+
+## 20261209-222350 — germplasm_seeds --load germplasm_results_20261209a.json
+- staged 36 rows (OK 36, FLAG 0, NO_SEED 0, LOADED 0, SKIP 0); acquisitionDate sources {'sheet': 36}; 0 events incomplete. Review staging_2026/germplasm_staging.csv.
+
+## 20261209-222350 — germplasm_seeds --commit --apply
+- inserted 36 Germplasm rows (seed sheets → occurrenceID FK); 0 held as FLAG; 0 seed-quality notes appended to Events.eventRemarks; 0 loaded rows backfilled (personID/acquisitionDate); new placeholder Persons none; acquisitionDate = photo-date proxy for 0 rows (issue #20). Backup `LEPA_SQL.db.bak-germplasm-20261209-222350`.
+
+## 20261209-222350 — germplasm_seeds --sheets-mm --apply
+- linked 22 seed-sheet / location-form images to Multimedia (Event tableID 11 / Location tableID 9), copied as LEPA_<date>_<sha8>.jpg. Backup `LEPA_SQL.db.bak-germplasmmm-20261209-222350`.
+
+## 20261209 — locations 33, 48, 49 seed sheets (Stage C); all three complete
+- PXL_20261209_220122285–220436792 (22 photos, Sven; transcribed by 2 read-only agents, every row validated vs DB): 3 location forms (33, 48, 49) + 19 seed sheets → +36 Germplasm (2126–2161, continuous; 4.21 g). Loc 33 (11), 48 (18), 49 (7) complete. Cleaners EB 19, AZ 8, MM 4, IC 3, JY 2. Weights confirmed by Sven: 3703 0.0736, 3748 0.0483. Germ 2138 plant number written '373/' → 3731 (Sven; event 673's only plant). Multimedia check OK (22). 1195 accessions on 1194 plants; 1130 with cleaner, 65 open.
