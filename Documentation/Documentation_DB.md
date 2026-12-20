@@ -129,13 +129,13 @@ The database is organised into **seven modules**. The `TableModules` table maps 
 | --------------- | --------------------------------------------------------------------------------------------------------------- |
 | **Admin**       | `Persons`, `Projects`, `Studies`, `Experiments`, `Notes`, `Protocols`, `Multimedia`, `Trials`, `Terms`, `TableModules` |
 | **Environment** | `EOs`, `Taxonomy`, `Locations`, `EORankings`                                                                   |
-| **Demography**  | `Events`, `EODemography`, `Phenotyping`                                                                         |
+| **Demography**  | `Events`, `EODemography`, `Phenotyping`, `InflorescencePhenotyping`                                             |
 | **Biobanking**  | `Occurrences`, `Germplasm`, `SeedLots`, `MolecularBank`, `TissueBank`, `TissueTransactions`, `PedigreeNodes`, `GermplasmTransactions` |
 | **Genetics**    | `Sequencing`, `GenotypingStatus`                                                                                |
 | **Breeding**    | `Crosses`                                                                                                       |
 | **Restoration** | `GerminationPlates`, `Germinations`                                                                             |
 
-> All 30 tables are registered in `TableModules`. The database also defines 4 SQL views — `vOccurrenceTraits` (occurrence + phenotyping + summed germplasm yield), `vUnimagedOccurrences` (occurrences with no image), `vSequencingOccurrence` (each sequencing library joined to its `occurrenceID`/`tissueID` via `MolecularBank` — the join point for the SRK pipeline), and `GermplasmIDs_EO27`.
+> All 34 tables are registered in `TableModules`. The database also defines 4 SQL views — `vOccurrenceTraits` (occurrence + phenotyping + summed germplasm yield + first-read raceme scores), `vUnimagedOccurrences` (occurrences with no image), `vSequencingOccurrence` (each sequencing library joined to its `occurrenceID`/`tissueID` via `MolecularBank` — the join point for the SRK pipeline), and `GermplasmIDs_EO27`.
 
 ---
 
@@ -249,9 +249,9 @@ Stores remarks on the data such as missing unique IDs (sometimes referred to as 
 
 ##### `Protocols`
 
-Stores metadata on the protocols used to conduct the experiments.
+Stores metadata on the protocols used to conduct the experiments and to produce derived records. Since 2026-12-20 each protocol row also records **where its code lives**: the protocol document, the scripts, the code repository and the exact git commit, so every record that cites a `protocolID` (e.g. `InflorescencePhenotyping`) can be traced back to, and reproduced with, the code that made it.
 
-*Term definitions not yet documented in the `Terms` table. Fields derived from the SQL schema.*
+*Term definitions for the six traceability columns are in the `Terms` table; the original columns are derived from the SQL schema.*
 
 | Field            | Type    | Standard | Notes / FK                   |
 | ---------------- | ------- | -------- | ---------------------------- |
@@ -264,6 +264,12 @@ Stores metadata on the protocols used to conduct the experiments.
 | `experimentID`   | INTEGER | —        | → `Experiments.experimentID` |
 | `submissionDate` | TEXT    | —        | —                            |
 | `studyID`        | INTEGER | —        | → `Studies.studyID`          |
+| `protocolDocument` | TEXT  | —        | Path in the code repository of the document defining the protocol |
+| `protocolScripts`  | TEXT  | —        | Scripts implementing the protocol (`; `-separated)                 |
+| `codeRepository`   | TEXT  | —        | URL of the code repository                                       |
+| `codeCommit`       | TEXT  | —        | Git commit at which the protocol and scripts were used           |
+| `dataLocation`     | TEXT  | —        | Where the raw files produced under the protocol are kept (not public) |
+| `protocolRemarks`  | TEXT  | —        | Caveats and summary of quality checks for the version            |
 
 ##### `Multimedia`
 
@@ -426,6 +432,35 @@ Stores image-based morphometric measurements of individual occurrences (see `Occ
 | `measurementDeterminedBy`   | Text    | [Darwin Core](http://rs.tdwg.org/dwc/terms/measurementDeterminedBy)   | Who/what determined the value (e.g., Claude vision, in-session)                                        |
 | `measurementDeterminedDate` | Text    | [Darwin Core](http://rs.tdwg.org/dwc/terms/measurementDeterminedDate) | Date the measurement was determined                                                                   |
 | `remarks`                   | Text    | —                                                                     | Free-text notes (occlusion, parallax, exceeds-ruler, etc.)                                            |
+
+<div align="right"><a href="#table-of-contents">↑ Table of Contents</a></div>
+
+---
+
+##### `InflorescencePhenotyping`
+
+Stores image-based scores of **inflorescence architecture** of individual occurrences: how many raceme (fruit-bearing axis) tips are visible and how branched the plant is. Each row is **one scoring read** of one photo. The analysis read is `readType = 'first'`; a random subset has an independent blind `'second'` read for repeatability, and human validation reads go in as `'human'`. Each read links to the scored photo (`Multimedia`), the size measurement made from the same photo (`Phenotyping`) and the protocol version (`Protocols`), which names the protocol document, scripts and git commit. `sourceRecord` points to the exact raw score file and row. Scoring rules and pipeline: [`Multimedia_pipeline/PHENOTYPE_RACEME_PROTOCOL.md`](../Multimedia_pipeline/PHENOTYPE_RACEME_PROTOCOL.md); loader: `phenotype_raceme_08_load_db.py`.
+
+| Field                 | Type    | Definition |
+| --------------------- | ------- | ---------- |
+| `inflorescenceID`     | Integer | Unique ID for the scoring read (primary key) |
+| `occurrenceID`        | Integer | → `Occurrences.occurrenceID` — the scored plant |
+| `multimediaID`        | Integer | → `Multimedia.multimediaID` — the photo that was scored |
+| `phenotypingID`       | Integer | → `Phenotyping.phenotypingID` — size measurement from the same photo |
+| `protocolID`          | Integer | → `Protocols.protocolID` — protocol version, scripts and code commit |
+| `readType`            | Text    | `first` (analysis read), `second` (blind re-read), `human` (validation) |
+| `boardNumberRead`     | Text    | Plant number read from the whiteboard, as written (alignment check only) |
+| `plantVisible`        | Text    | `yes` / `partial` / `no` |
+| `nBasalStems`         | Integer | Stems arising at or near the base; NULL if hidden |
+| `nRacemeTips`         | Integer | Visible raceme tips (lower bound), capped at 40; NULL if not countable |
+| `tipsCapped`          | Integer | 1 = more than 40 visible, recorded as 40 (right-censored); 0 otherwise |
+| `maxBranchOrder`      | Integer | 0 unbranched, 1 stems branch, 2 branches branch; NULL if not traceable |
+| `branchingClass`      | Integer | 1 simple, 2 branched and countable, 3 dense mound; NULL if the photo could not be scored |
+| `scoreConfidence`     | Text    | Scorer's confidence in `nRacemeTips` (low / medium / high) |
+| `scoreDeterminedBy`   | Text    | Who or what made the read (agent and model, or person) |
+| `scoreDeterminedDate` | Text    | Date of the read (YYYY-MM-DD) |
+| `sourceRecord`        | Text    | Raw score file and row, relative to `Protocols.dataLocation` |
+| `remarks`             | Text    | Scorer notes and loading notes |
 
 <div align="right"><a href="#table-of-contents">↑ Table of Contents</a></div>
 
