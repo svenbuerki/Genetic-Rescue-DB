@@ -1191,3 +1191,8 @@
 - **eventCondition half points → more encroached class (floor):** 26 Events rows (2026): 1.5→1 ×15, 2.5→2 ×9, 2.25→2 ×1, 3.5→3 ×1. Original value appended to eventRemarks ("eventCondition X recorded; rounded to Y (more encroached), 2026-12-20, approved S. Buerki"). Change list: LEPA_bet-hedging/Data_cleaning/changes_condition_halfpoints.csv.
 - **eventDefinition case:** 129 Events rows (2026): 'yes'→'Yes' ×97, 'no'→'No' ×32 (case only, no remark). Change list: LEPA_bet-hedging/Data_cleaning/changes_definition_case.csv.
 - Both lists verified against the DB before applying (every row matched its stated old value). Backup `LEPA_SQL.db.bak-eventcleanup-20261220`. Stage A data-entry checks (IMAGE_PIPELINE_GUIDE) gained both rules. Not changed: 13 eventCondition text values 'NA'/'N/A' and 15 NULL, 14 NULL eventDefinition (missing values under review by Sven/bet-hedging).
+
+## 20261221 — raceme rollout photo-link checks (Sven)
+- Raceme rollout (LEPA_bet-hedging/Raceme_rollout; 1893 plants + 189 second reads, read-only on the DB) compared each board number with the linked occurrence. Two needed a look:
+- **multimediaID 2196 (JCN_1052, linked to occ 3143):** board reads OC 3142 but EV 0472, W24/H17, which match occ 3143 (event 472); occ 3142 has its own photo (2195, EV 0471, H18) and is a different plant. Crew wrote the wrong OC number; link kept, remark added to Multimedia.remarks. Backup `LEPA_SQL.db.bak-R1238remark-20261221`.
+- **multimediaID 7 (BC-G-EDIT.jpg, linked to occ 342):** digitally added "0842" on the board; EO 26-1 and 6/24/25 match occ 342. Occ 842 is a genotyping-import placeholder (2023 leaf tissue, no field metadata). Sven: keep the link to 342, no change; open an issue only if needed.
