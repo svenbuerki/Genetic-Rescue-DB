@@ -181,6 +181,10 @@ these on every event before it is loaded, whether typed by hand or read by OCR:
 - **The fruiting-area value goes in `measurementValuePlantArea` (m²)**, not in a count field and
   not in the crown field (2025 sheets sometimes wrote "1.5 m² total" there).
 - **`eventDate` is `MM-DD-YYYY`**, with the year.
+- **`eventCondition` is a whole number from 1 to 4** (4 = no invasion … 1 = fully invaded). A half
+  point written on the form (e.g. "2.5") is entered as the **more encroached** class (2), and the
+  value as written goes in `eventRemarks` (Sven, 2026-12-20).
+- **`eventDefinition` (defined edge) is exactly `Yes` or `No`**, with a capital letter.
 - **Coordinates are numeric decimal degrees** with a minus sign on the longitude, and fall with
   the other events of their location. A point far from the rest is usually a one-digit error;
   two events with identical coordinates usually mean a value was copied.
