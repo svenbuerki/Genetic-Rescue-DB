@@ -12,12 +12,13 @@ Value rules: 'NA' or empty -> NULL; tips_capped yes/no -> 1/0. A read with no ra
 branching_class is 1 is a scorer placeholder ("could not score"), so branchingClass is stored as NULL with a
 remark (record kept, value missing). A board number that differs from the occurrenceID is noted in remarks.
 
-Pilot reads: Inflorescence_pilot/scores/score_A*.csv (readType first) and score_B*.csv (second), keyed by
-sample.csv. Rollout: Raceme_rollout/scores/score_B###.csv (first) and score_R2_###.csv (second), keyed by
+Pilot reads: PILOT_DIR/scores/score_A*.csv (readType first) and score_B*.csv (second), keyed by
+sample.csv. Rollout: ROLLOUT_DIR/scores/score_B###.csv (first) and score_R2_###.csv (second), keyed by
 rollout.csv. scoreDeterminedDate = date of the score file.
 
 Usage (dry run unless --apply; back up the DB first):
   python3 phenotype_raceme_08_load_db.py PILOT_DIR ROLLOUT_DIR --commit <git hash> [--apply]
+  e.g. PILOT_DIR = SQL_DB/Phenotyping_data/raceme/pilot, ROLLOUT_DIR = SQL_DB/Phenotyping_data/raceme/rollout
 """
 import argparse
 import csv
@@ -46,7 +47,7 @@ PROTOCOLS = [
               "from mother-plant field photos: 90 plants (30 small/medium/large, 2025+2026), two blind reads each.",
          doc="Multimedia_pipeline/PHENOTYPE_RACEME_PROTOCOL.md (v1.0 section = scoring rules)",
          scripts="phenotype_raceme_01_select_sample.py; phenotype_raceme_02_analyse.R; phenotype_raceme_08_load_db.py",
-         data="LEPA_bet-hedging/Inflorescence_pilot (sample.csv, scores/score_A*.csv, scores/score_B*.csv)",
+         data="LEPA_fieldwork_protocol/SQL_DB/Phenotyping_data/raceme/pilot (sample.csv, scores/score_A*.csv, scores/score_B*.csv)",
          remarks="Scores made by Claude Code agents from the photos alone. 2026 boards show field-written W/H, so "
                  "2026 reads are not fully blind to plant size."),
     dict(title="Raceme scoring rollout v1.1", version="1.1", date="2026-12-20",
@@ -56,7 +57,7 @@ PROTOCOLS = [
          scripts="phenotype_raceme_03_rollout_sample.py; phenotype_raceme_04_render_views.py; "
                  "phenotype_raceme_05_check_scores.py; phenotype_raceme_06_agreement.py; "
                  "phenotype_raceme_07_validation_sheet.py; phenotype_raceme_08_load_db.py",
-         data="LEPA_bet-hedging/Raceme_rollout (rollout.csv, batches/, scores/score_B###.csv, scores/score_R2_###.csv)",
+         data="LEPA_fieldwork_protocol/SQL_DB/Phenotyping_data/raceme/rollout (rollout.csv, batches/, scores/score_B###.csv, scores/score_R2_###.csv)",
          remarks="One agent per 30-photo batch, prepared views only. Second-read agreement: branching class 86% "
                  "(kappa 0.75), raceme tips r = 0.96. Same scoring rules as v1.0; 2026 boards show W/H."),
 ]

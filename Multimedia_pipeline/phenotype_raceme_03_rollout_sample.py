@@ -12,7 +12,7 @@ Outputs in OUTDIR:
   batches/<batch>.csv  ~30 images per first-read batch, and R2_<batch>.csv for the second reads
   scores/              empty; scorers write score_<batch>.csv and score_R2_<batch>.csv here
 Usage:  python3 SQL_DB/Multimedia_pipeline/phenotype_raceme_03_rollout_sample.py OUTDIR PILOT_SAMPLE_CSV
-        e.g. OUTDIR = LEPA_bet-hedging/Raceme_rollout, PILOT_SAMPLE_CSV = LEPA_bet-hedging/Inflorescence_pilot/sample.csv
+        e.g. OUTDIR = SQL_DB/Phenotyping_data/raceme/rollout, PILOT_SAMPLE_CSV = SQL_DB/Phenotyping_data/raceme/pilot/sample.csv
 """
 import csv
 import os

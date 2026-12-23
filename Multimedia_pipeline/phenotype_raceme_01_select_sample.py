@@ -7,7 +7,7 @@ only, given to the scorers so they do not see plant size or yield).
 Moved 2026-12-20 from LEPA_bet-hedging/Inflorescence_pilot/01_select_sample.py so that all phenotyping
 scripts live in SQL_DB/Multimedia_pipeline/ (next to 03_phenotype.py). The pilot's data stay in OUTDIR.
 Usage:  python3 SQL_DB/Multimedia_pipeline/phenotype_raceme_01_select_sample.py OUTDIR
-        OUTDIR (required) is the pilot's data folder, e.g. LEPA_bet-hedging/Inflorescence_pilot.
+        OUTDIR (required) is the pilot's data folder, e.g. SQL_DB/Phenotyping_data/raceme/pilot.
         Never point it at an existing pilot folder: it overwrites sample.csv.
 """
 import csv
@@ -20,7 +20,7 @@ SQL_DB = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(SQL_DB, "LEPA_SQL.db")
 IMG_DIR = os.path.join(SQL_DB, "Multimedia_main")
 if len(sys.argv) != 2:
-    sys.exit("usage: phenotype_raceme_01_select_sample.py OUTDIR   (e.g. LEPA_bet-hedging/Inflorescence_pilot)")
+    sys.exit("usage: phenotype_raceme_01_select_sample.py OUTDIR   (e.g. SQL_DB/Phenotyping_data/raceme/pilot)")
 OUTDIR = sys.argv[1]
 N_PER_STRATUM = 15
 SEED = 20261220

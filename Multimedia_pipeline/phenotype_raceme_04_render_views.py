@@ -7,7 +7,7 @@ For every rolloutID in OUTDIR/batches/<batch>.csv write, in VIEWS_DIR:
 Scorers (read-only agents) open only these views, never the originals. Views are temporary: delete them
 after each wave. Run under `nice` and in waves of about 4 batches to keep the machine responsive.
 Usage:  nice -n 15 python3 phenotype_raceme_04_render_views.py OUTDIR VIEWS_DIR BATCH [BATCH ...]
-        e.g. ... LEPA_bet-hedging/Raceme_rollout /tmp/views B001 B002 B003 B004   (or R2_001 ...)
+        e.g. ... SQL_DB/Phenotyping_data/raceme/rollout /tmp/views B001 B002 B003 B004   (or R2_001 ...)
 """
 import csv
 import os
